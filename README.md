@@ -64,5 +64,10 @@ ShanWeiZhouHei 16
 ConcisePixel 10  
 **DOWNLOADS:** [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=ffffff)](https://github.com/yzdnn/ConcisePixel-10) [![猫啃网 / maoken](https://shields.io/badge/%E7%8C%AB%E5%95%83%E7%BD%91-fe5e52?style=flat-square)](https://www.maoken.com/freefonts/31643.html)  
 <br>
+![精简像素体 12 / ConcisePixel 12](./images/ConcisePixel-12_day.png#gh-light-mode-only)
+![精简像素体 12 / ConcisePixel 12](./images/ConcisePixel-12_night.png#gh-dark-mode-only)  
+ConcisePixel 12  
+**DOWNLOADS:** [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=ffffff)](https://github.com/yzdnn/ConcisePixel-12) 
+<br>
 更多字体正在制作中，敬请期待……  
 More fonts are WIP — please stay tuned!
